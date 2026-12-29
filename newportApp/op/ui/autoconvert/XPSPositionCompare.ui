@@ -678,7 +678,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M1)</string>
+                <string> P=$(P), M=$(M)</string>
             </property>
         </widget>
         <zorder>caLabel_0</zorder>

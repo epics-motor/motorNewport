@@ -637,7 +637,7 @@ border-radius: 2px;
                     <enum>caLineEdit::WidthAndHeight</enum>
                 </property>
                 <property name="channel">
-                    <string>$(P)$(M)PC)StartPosition_RBV</string>
+                    <string>$(P)$(M)PCOStartPosition_RBV</string>
                 </property>
                 <property name="foreground">
                     <color alpha="255">

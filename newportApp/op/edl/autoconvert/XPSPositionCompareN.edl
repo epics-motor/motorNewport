@@ -234,7 +234,7 @@ x 350
 y 10
 w 100
 h 20
-controlPv "$(P)$(M)PC)StartPosition_RBV"
+controlPv "$(P)$(M)PCOStartPosition_RBV"
 format "decimal"
 font "helvetica-medium-r-14.0"
 fontAlign "center"

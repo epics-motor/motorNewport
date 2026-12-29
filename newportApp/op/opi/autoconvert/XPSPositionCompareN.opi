@@ -665,7 +665,7 @@ $(pv_value)</tooltip>
       <name>Text Update</name>
       <precision>0</precision>
       <precision_from_pv>true</precision_from_pv>
-      <pv_name>$(P)$(M)PC)StartPosition_RBV</pv_name>
+      <pv_name>$(P)$(M)PCOStartPosition_RBV</pv_name>
       <pv_value />
       <rotation_angle>0.0</rotation_angle>
       <rules />

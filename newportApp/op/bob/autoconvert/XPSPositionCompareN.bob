@@ -214,7 +214,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>text update #49</name>
-      <pv_name>$(P)$(M)PC)StartPosition_RBV</pv_name>
+      <pv_name>$(P)$(M)PCOStartPosition_RBV</pv_name>
       <x>345</x>
       <y>5</y>
       <font>

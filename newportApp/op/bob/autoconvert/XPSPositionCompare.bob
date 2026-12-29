@@ -251,9 +251,6 @@
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>composite #52</name>
-    <macros>
-      <M>$(M1)</M>
-    </macros>
     <file>XPSPositionCompareN.bob</file>
     <x>5</x>
     <y>80</y>

@@ -51,7 +51,6 @@
     <height>55</height>
     <macros>
       <include_parent_macros>true</include_parent_macros>
-      <M>$(M1)</M>
     </macros>
     <name>Linking Container</name>
     <opi_file>XPSPositionCompareN.opi</opi_file>
