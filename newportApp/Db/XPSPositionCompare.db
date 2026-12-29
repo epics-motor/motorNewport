@@ -2,76 +2,32 @@
 # Mark Rivers
 # March 10, 2015
 
+include "positionCompare.template"
+
 record(mbbo,"$(P)$(R)PositionCompareMode") {
     field(DTYP, "asynInt32")
     field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MODE")
     field(ZRVL, "0")
-    field(ZRST, "Disable")
+    field(ZRST, "Position compare")
     field(ONVL, "1")
-    field(ONST, "Position compare")
+    field(ONST, "AquadB windowed")
     field(TWVL, "2")
-    field(TWST, "AquadB windowed")
+    field(TWST, "AquadB always")
     field(THVL, "3")
-    field(THST, "AquadB always")
-    field(FRVL, "4")
-    field(FRST, "AquadB prescaler")
+    field(THST, "AquadB prescaler")
 }
 
 record(mbbi,"$(P)$(R)PositionCompareMode_RBV") {
     field(DTYP, "asynInt32")
     field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MODE")
     field(ZRVL, "0")
-    field(ZRST, "Disable")
+    field(ZRST, "Position compare")
     field(ONVL, "1")
-    field(ONST, "Position compare")
+    field(ONST, "AquadB windowed")
     field(TWVL, "2")
-    field(TWST, "AquadB windowed")
+    field(TWST, "AquadB always")
     field(THVL, "3")
-    field(THST, "AquadB always")
-    field(FRVL, "4")
-    field(FRST, "AquadB prescaler")
-    field(SCAN, "I/O Intr")
-}
-
-record(ao,"$(P)$(R)PositionCompareMinPosition") {
-    field(PINI, "YES")
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MIN_POSITION")
-}
-
-record(ai,"$(P)$(R)PositionCompareMinPosition_RBV") {
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MIN_POSITION")
-    field(SCAN, "I/O Intr")
-}
-
-record(ao,"$(P)$(R)PositionCompareMaxPosition") {
-    field(PINI, "YES")
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MAX_POSITION")
-}
-
-record(ai,"$(P)$(R)PositionCompareMaxPosition_RBV") {
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MAX_POSITION")
-    field(SCAN, "I/O Intr")
-}
-
-record(ao,"$(P)$(R)PositionCompareStepSize") {
-    field(PINI, "YES")
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_STEP_SIZE")
-}
-
-record(ai,"$(P)$(R)PositionCompareStepSize_RBV") {
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_STEP_SIZE")
+    field(THST, "AquadB prescaler")
     field(SCAN, "I/O Intr")
 }
 

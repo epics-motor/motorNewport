@@ -1,6 +1,4 @@
+file positionCompare_settings.req P=$(P), R=$(R)
 $(P)$(R)PositionCompareMode
-$(P)$(R)PositionCompareMinPosition
-$(P)$(R)PositionCompareMaxPosition
-$(P)$(R)PositionCompareStepSize
 $(P)$(R)PositionComparePulseWidth
 $(P)$(R)PositionCompareSettlingTime
