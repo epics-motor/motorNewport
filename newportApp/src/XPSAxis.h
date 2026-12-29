@@ -48,8 +48,8 @@ class epicsShareClass XPSAxis : public asynMotorAxis
   asynStatus setIGain(double gain);
   asynStatus setDGain(double gain);
   asynStatus setClosedLoop(bool closedLoop);
-  asynStatus setPositionCompare();
-  asynStatus getPositionCompare();
+  asynStatus enablePCO(bool enable);
+  asynStatus getPCO();
 
   virtual asynStatus defineProfile(double *positions, size_t numPoints);
   virtual asynStatus readbackProfile();

@@ -937,7 +937,7 @@ double XPSAxis::XPSStepToMotorRecStep(double XPSStep)
   return motorRecStep;
 }
 
-asynStatus XPSAxis::setPositionCompare()
+asynStatus XPSAxis::enablePCO(bool enable)
 {
   int mode;
   double minPosition, maxPosition, interFactor, stepSize, pulseWidth, settlingTime;
@@ -946,15 +946,26 @@ asynStatus XPSAxis::setPositionCompare()
   int status;
   static const char *functionName = "setPositionCompare";
 
+  // Disable the position compare so we can set parameters
+  status = PositionerPositionCompareDisable(pollSocket_, positionerName_);
+  if (status) {
+    asynPrint(pasynUser_, ASYN_TRACE_ERROR,
+              "%s:%s: [%s,%d]: error calling PositionerPositionCompareDisable status=%d\n",
+              driverName, functionName, pC_->portName, axisNo_, status);
+    return asynError;
+  }
+
+  if (!enable) goto done;
+
   pC_->getIntegerParam(axisNo_, pC_->XPSPositionCompareMode_,         &mode);
-  pC_->getDoubleParam (axisNo_, pC_->XPSPositionCompareMinPosition_,  &minPosition);
-  pC_->getDoubleParam (axisNo_, pC_->XPSPositionCompareMaxPosition_,  &maxPosition);
-  pC_->getDoubleParam (axisNo_, pC_->XPSPositionCompareStepSize_,     &stepSize);
+  pC_->getDoubleParam (axisNo_, pC_->PCOStartPosition_,               &minPosition);
+  pC_->getDoubleParam (axisNo_, pC_->PCOEndPosition_,                 &maxPosition);
+  pC_->getDoubleParam (axisNo_, pC_->PCOIncrement_,                   &stepSize);
   pC_->getIntegerParam(axisNo_, pC_->XPSPositionComparePulseWidth_,   &itemp);
   pulseWidth = positionComparePulseWidths[itemp];
   pC_->getIntegerParam(axisNo_, pC_->XPSPositionCompareSettlingTime_, &itemp);
   settlingTime = positionCompareSettlingTimes[itemp];
-  pC_->getIntegerParam (axisNo_, pC_->XPSPositionCompareInterFactor_,  &itemp);
+  pC_->getIntegerParam (axisNo_, pC_->XPSPositionCompareInterFactor_, &itemp);
   interFactor = positionCompareInterFactor[itemp];
   
   // minPosition and maxPosition are in motor record units. Convert to XPS units
@@ -970,14 +981,6 @@ asynStatus XPSAxis::setPositionCompare()
     minPosition = temp;
   }
 
-  // Disable the position compare so we can set parameters
-  status = PositionerPositionCompareDisable(pollSocket_, positionerName_);
-  if (status) {
-    asynPrint(pasynUser_, ASYN_TRACE_ERROR,
-              "%s:%s: [%s,%d]: error calling PositionerPositionCompareDisable status=%d\n",
-              driverName, functionName, pC_->portName, axisNo_, status);
-    return asynError;
-  }
   status = PositionerPositionComparePulseParametersSet(pollSocket_, positionerName_, pulseWidth, settlingTime);
   if (status) {
     asynPrint(pasynUser_, ASYN_TRACE_ERROR,
@@ -987,9 +990,6 @@ asynStatus XPSAxis::setPositionCompare()
     return asynError;
   }
   switch (mode) {
-    case XPSPositionCompareModeDisable:
-      break;
-  
     case XPSPositionCompareModePulse:
       status = PositionerPositionCompareSet(pollSocket_, positionerName_, minPosition, maxPosition, stepSize);
       if (status) {
@@ -1054,7 +1054,8 @@ asynStatus XPSAxis::setPositionCompare()
       }
       break;
   } 
-   
+  
+  done: 
   asynPrint(pasynUser_, ASYN_TRACE_FLOW,
             "%s:%s: set XPS %s, axis %d positionCompare set and enable\n",
              driverName, functionName, pC_->portName, axisNo_);
@@ -1062,7 +1063,7 @@ asynStatus XPSAxis::setPositionCompare()
   return asynSuccess;
 }
 
-asynStatus XPSAxis::getPositionCompare()
+asynStatus XPSAxis::getPCO()
 {
   bool enable;
   int status;
@@ -1095,9 +1096,9 @@ asynStatus XPSAxis::getPositionCompare()
       maxPosition = minPosition;
       minPosition = temp;
     }
-//    setDoubleParam(pC_->XPSPositionCompareMinPosition_,  XPSPositionToMotorRecPosition(minPosition));
-//    setDoubleParam(pC_->XPSPositionCompareMaxPosition_,  XPSPositionToMotorRecPosition(maxPosition));
-    setDoubleParam(pC_->XPSPositionCompareStepSize_,     fabs(XPSStepToMotorRecStep(stepSize)));
+//    setDoubleParam(pC_->PCOStartPosition_,  XPSPositionToMotorRecPosition(minPosition));
+//    setDoubleParam(pC_->PCOEndPosition_,  XPSPositionToMotorRecPosition(maxPosition));
+    setDoubleParam(pC_->PCOIncrement_,     fabs(XPSStepToMotorRecStep(stepSize)));
   } 
   status = PositionerPositionCompareAquadBWindowedGet(pollSocket_, positionerName_, &minPosition, &maxPosition, &enable);
   if (status == 0) {
@@ -1107,8 +1108,8 @@ asynStatus XPSAxis::getPositionCompare()
       maxPosition = minPosition;
       minPosition = temp;
     }
-//    setDoubleParam(pC_->XPSPositionCompareMinPosition_,  XPSPositionToMotorRecPosition(minPosition));
-//    setDoubleParam(pC_->XPSPositionCompareMaxPosition_,  XPSPositionToMotorRecPosition(maxPosition));
+//    setDoubleParam(pC_->PCOStartPosition_,  XPSPositionToMotorRecPosition(minPosition));
+//    setDoubleParam(pC_->PCOEndPosition_,  XPSPositionToMotorRecPosition(maxPosition));
   }
   asynPrint(pasynUser_, ASYN_TRACE_FLOW,
             "%s:%s: set XPS %s, axis %d "
