@@ -678,7 +678,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M1)</string>
+                <string> P=$(P), M=$(M1)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_1">
@@ -702,7 +702,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M2)</string>
+                <string> P=$(P), M=$(M2)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_2">
@@ -726,7 +726,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M3)</string>
+                <string> P=$(P), M=$(M3)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_3">
@@ -750,7 +750,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M4)</string>
+                <string> P=$(P), M=$(M4)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_4">
@@ -774,7 +774,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M5)</string>
+                <string> P=$(P), M=$(M5)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_5">
@@ -798,7 +798,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M6)</string>
+                <string> P=$(P), M=$(M6)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_6">
@@ -822,7 +822,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M7)</string>
+                <string> P=$(P), M=$(M7)</string>
             </property>
         </widget>
         <widget class="caInclude" name="caInclude_7">
@@ -846,7 +846,7 @@ border-radius: 2px;
                 <string>XPSPositionCompareN.ui</string>
             </property>
             <property name="macro">
-                <string> M=$(M8)</string>
+                <string> P=$(P), M=$(M8)</string>
             </property>
         </widget>
         <zorder>caLabel_0</zorder>
