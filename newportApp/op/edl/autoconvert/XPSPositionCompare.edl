@@ -5,7 +5,7 @@ minor 0
 release 1
 x 428
 y 115
-w 880
+w 1030
 h 140
 font "helvetica-medium-r-18.0"
 ctlFont "helvetica-bold-r-10.0"
@@ -70,7 +70,7 @@ beginObjectProperties
 major 4
 minor 1
 release 1
-x 310
+x 401
 y 5
 w 229
 h 26
@@ -92,7 +92,7 @@ minor 0
 release 0
 x 2
 y 34
-w 880
+w 1030
 h 0
 lineColor rgb 0 0 0
 fillColor rgb 0 0 0
@@ -100,7 +100,7 @@ lineWidth 0
 numPoints 2 {
 xPoints  {
 0 2
-1 882
+1 1032
 }
 yPoints  {
 0 34
@@ -126,267 +126,6 @@ useDisplayBg
 value {
   "Mode"
 }
-endObjectProperties
-
-# (Rectangle)
-object activeRectangleClass
-beginObjectProperties
-major 4
-minor 0
-release 0
-x 5
-y 80
-w 870
-h 55
-lineColor rgb 0 0 0
-fillColor rgb 0 0 0
-lineWidth 0
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 10
-y 110
-w 200
-h 20
-controlPv "$(P)$(M1).DESC"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "left"
-fgColor rgb 0 0 0
-bgColor rgb 50944 47872 27904
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 215
-y 88
-w 130
-h 18
-controlPv "$(P)$(M1)PositionCompareMode_RBV"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor rgb 47872 47872 47872
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Control)
-object activeXTextDspClass
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 560
-y 110
-w 100
-h 20
-controlPv "$(P)$(M1)PositionCompareStepSize"
-format "decimal"
-font "helvetica-medium-r-12.0"
-fontAlign "left"
-fgColor rgb 0 0 0
-bgColor rgb 29440 57088 65280
-editable
-motifWidget
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 560
-y 88
-w 100
-h 18
-controlPv "$(P)$(M1)PositionCompareStepSize_RBV"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor rgb 47872 47872 47872
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 665
-y 88
-w 100
-h 18
-controlPv "$(P)$(M1)PositionComparePulseWidth_RBV"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor rgb 47872 47872 47872
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 770
-y 88
-w 100
-h 18
-controlPv "$(P)$(M1)PositionCompareSettlingTime_RBV"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor rgb 47872 47872 47872
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Control)
-object activeXTextDspClass
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 350
-y 110
-w 100
-h 20
-controlPv "$(P)$(M1)PositionCompareMinPosition"
-format "decimal"
-font "helvetica-medium-r-12.0"
-fontAlign "left"
-fgColor rgb 0 0 0
-bgColor rgb 29440 57088 65280
-editable
-motifWidget
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 350
-y 88
-w 100
-h 18
-controlPv "$(P)$(M1)PositionCompareMinPosition_RBV"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor rgb 47872 47872 47872
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Control)
-object activeXTextDspClass
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 455
-y 110
-w 100
-h 20
-controlPv "$(P)$(M1)PositionCompareMaxPosition"
-format "decimal"
-font "helvetica-medium-r-12.0"
-fontAlign "left"
-fgColor rgb 0 0 0
-bgColor rgb 29440 57088 65280
-editable
-motifWidget
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
-endObjectProperties
-
-# (Text Monitor)
-object activeXTextDspClass:noedit
-beginObjectProperties
-major 4
-minor 7
-release 0
-x 455
-y 88
-w 100
-h 18
-controlPv "$(P)$(M1)PositionCompareMaxPosition_RBV"
-format "decimal"
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor rgb 47872 47872 47872
-limitsFromDb
-nullColor rgb 60928 46592 11008
-smartRefresh
-fastUpdate
-newPos
-objType "controls"
 endObjectProperties
 
 # (Static Text)
@@ -435,9 +174,9 @@ beginObjectProperties
 major 4
 minor 1
 release 1
-x 590
+x 565
 y 56
-w 41
+w 90
 h 20
 font "helvetica-medium-r-14.0"
 fontAlign "center"
@@ -445,7 +184,7 @@ fgColor rgb 2560 0 47104
 bgColor index 3
 useDisplayBg
 value {
-  "Size"
+  "Increment"
 }
 endObjectProperties
 
@@ -455,9 +194,9 @@ beginObjectProperties
 major 4
 minor 1
 release 1
-x 365
+x 375
 y 40
-w 71
+w 50
 h 20
 font "helvetica-medium-r-14.0"
 fontAlign "center"
@@ -465,7 +204,7 @@ fgColor rgb 2560 0 47104
 bgColor index 3
 useDisplayBg
 value {
-  "Minimum"
+  "Start"
 }
 endObjectProperties
 
@@ -475,9 +214,9 @@ beginObjectProperties
 major 4
 minor 1
 release 1
-x 468
+x 486
 y 40
-w 75
+w 39
 h 20
 font "helvetica-medium-r-14.0"
 fontAlign "center"
@@ -485,27 +224,7 @@ fgColor rgb 2560 0 47104
 bgColor index 3
 useDisplayBg
 value {
-  "Maximum"
-}
-endObjectProperties
-
-# (Static Text)
-object activeXTextClass
-beginObjectProperties
-major 4
-minor 1
-release 1
-x 589
-y 40
-w 43
-h 20
-font "helvetica-medium-r-14.0"
-fontAlign "center"
-fgColor rgb 2560 0 47104
-bgColor index 3
-useDisplayBg
-value {
-  "Step"
+  "End"
 }
 endObjectProperties
 
@@ -589,63 +308,66 @@ value {
 }
 endObjectProperties
 
-# (Menu Button)
-object activeMenuButtonClass
+# (Static Text)
+object activeXTextClass
 beginObjectProperties
 major 4
-minor 0
-release 0
-x 215
-y 110
-w 130
+minor 1
+release 1
+x 921
+y 56
+w 60
 h 20
-fgColor rgb 0 0 0
-bgColor rgb 29440 57088 65280
-inconsistentColor rgb 17920 17920 17920
-topShadowColor rgb 55808 55808 55808
-botShadowColor rgb 17920 17920 17920
-controlPv "$(P)$(M1)PositionCompareMode"
-indicatorPv "$(P)$(M1)PositionCompareMode"
-font "helvetica-medium-r-12.0"
+font "helvetica-medium-r-14.0"
+fontAlign "center"
+fgColor rgb 2560 0 47104
+bgColor index 3
+useDisplayBg
+value {
+  "Enable"
+}
 endObjectProperties
 
-# (Menu Button)
-object activeMenuButtonClass
+# (Group)
+object activeGroupClass
 beginObjectProperties
 major 4
 minor 0
 release 0
-x 665
-y 110
-w 100
-h 20
+x 5
+y 80
+w 1020
+h 55
+
+beginGroup
+
+# (Embedded Window)
+object activePipClass
+beginObjectProperties
+major 4
+minor 1
+release 0
+x 5
+y 80
+w 1020
+h 55
 fgColor rgb 0 0 0
-bgColor rgb 29440 57088 65280
-inconsistentColor rgb 17920 17920 17920
-topShadowColor rgb 55808 55808 55808
-botShadowColor rgb 17920 17920 17920
-controlPv "$(P)$(M1)PositionComparePulseWidth"
-indicatorPv "$(P)$(M1)PositionComparePulseWidth"
-font "helvetica-medium-r-12.0"
+bgColor rgb 65280 65280 65280
+topShadowColor rgb 65280 65280 65280
+botShadowColor rgb 0 0 0
+displaySource "file"
+file "XPSPositionCompareN.edl;"
+sizeOfs 5
+numDsps 1
+displayFileName {
+  0 "XPSPositionCompareN.edl;"
+}
+noScroll
 endObjectProperties
 
-# (Menu Button)
-object activeMenuButtonClass
-beginObjectProperties
-major 4
-minor 0
-release 0
-x 770
-y 110
-w 100
-h 20
-fgColor rgb 0 0 0
-bgColor rgb 29440 57088 65280
-inconsistentColor rgb 17920 17920 17920
-topShadowColor rgb 55808 55808 55808
-botShadowColor rgb 17920 17920 17920
-controlPv "$(P)$(M1)PositionCompareSettlingTime"
-indicatorPv "$(P)$(M1)PositionCompareSettlingTime"
-font "helvetica-medium-r-12.0"
+endGroup
+
+visMin "A"
+visMax "1"
 endObjectProperties
 
