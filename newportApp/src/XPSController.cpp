@@ -159,9 +159,6 @@ XPSController::XPSController(const char *portName, const char *IPAddress, int IP
   createParam(XPSMinJerkString,                       asynParamFloat64, &XPSMinJerk_);
   createParam(XPSMaxJerkString,                       asynParamFloat64, &XPSMaxJerk_);
   createParam(XPSPositionCompareModeString,           asynParamInt32,   &XPSPositionCompareMode_);
-  createParam(XPSPositionCompareMinPositionString,    asynParamFloat64, &XPSPositionCompareMinPosition_);
-  createParam(XPSPositionCompareMaxPositionString,    asynParamFloat64, &XPSPositionCompareMaxPosition_);
-  createParam(XPSPositionCompareStepSizeString,       asynParamFloat64, &XPSPositionCompareStepSize_);
   createParam(XPSPositionCompareInterFactorString,    asynParamInt32,   &XPSPositionCompareInterFactor_);
   createParam(XPSPositionComparePulseWidthString,     asynParamInt32,   &XPSPositionComparePulseWidth_);
   createParam(XPSPositionCompareSettlingTimeString,   asynParamInt32,   &XPSPositionCompareSettlingTime_);
@@ -283,12 +280,6 @@ asynStatus XPSController::writeInt32(asynUser *pasynUser, epicsInt32 value)
       status = asynError;
     }
 
-  } else if ((function == XPSPositionCompareMode_)       ||
-             (function == XPSPositionComparePulseWidth_) ||
-             (function == XPSPositionCompareStepSize_)) {
-    status = pAxis->setPositionCompare();
-    status = pAxis->getPositionCompare();
-
   } else {
     /* Call base class method */
     status = asynMotorController::writeInt32(pasynUser, value);
@@ -317,17 +308,13 @@ asynStatus XPSController::writeFloat64(asynUser *pasynUser, epicsFloat64 value)
   /* Set the parameter and readback in the parameter library. */
   status = pAxis->setDoubleParam(function, value);
 
-  if ((function == XPSPositionCompareMinPosition_) ||
-      (function == XPSPositionCompareMaxPosition_) ||
-      (function == XPSPositionCompareStepSize_)) {
-    status = pAxis->setPositionCompare();
-    status = pAxis->getPositionCompare();
-
-  } else {
+  // No functions are currently implemented
+  if (0) {
+  } else { 
     /* Call base class method */
     status = asynMotorController::writeFloat64(pasynUser, value);
-
   }
+
   /* Do callbacks so higher layers see any changes */
   pAxis->callParamCallbacks();
   
@@ -875,7 +862,7 @@ asynStatus XPSController::runProfile()
   double time;
   int i;
   int moveMode;
-  char message[MAX_MESSAGE_LEN];
+  char message[MAX_GATHERING_STRING + 100];
   char buffer[MAX_GATHERING_STRING];
   char fileName[MAX_FILENAME_LEN];
   char groupName[MAX_GROUPNAME_LEN];

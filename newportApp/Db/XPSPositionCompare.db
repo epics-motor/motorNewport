@@ -2,80 +2,36 @@
 # Mark Rivers
 # March 10, 2015
 
-record(mbbo,"$(P)$(R)PositionCompareMode") {
+include "positionCompare.template"
+
+record(mbbo,"$(P)$(M)PositionCompareMode") {
     field(DTYP, "asynInt32")
     field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MODE")
     field(ZRVL, "0")
-    field(ZRST, "Disable")
+    field(ZRST, "Position compare")
     field(ONVL, "1")
-    field(ONST, "Position compare")
+    field(ONST, "AquadB windowed")
     field(TWVL, "2")
-    field(TWST, "AquadB windowed")
+    field(TWST, "AquadB always")
     field(THVL, "3")
-    field(THST, "AquadB always")
-    field(FRVL, "4")
-    field(FRST, "AquadB prescaler")
+    field(THST, "AquadB prescaler")
 }
 
-record(mbbi,"$(P)$(R)PositionCompareMode_RBV") {
+record(mbbi,"$(P)$(M)PositionCompareMode_RBV") {
     field(DTYP, "asynInt32")
     field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MODE")
     field(ZRVL, "0")
-    field(ZRST, "Disable")
+    field(ZRST, "Position compare")
     field(ONVL, "1")
-    field(ONST, "Position compare")
+    field(ONST, "AquadB windowed")
     field(TWVL, "2")
-    field(TWST, "AquadB windowed")
+    field(TWST, "AquadB always")
     field(THVL, "3")
-    field(THST, "AquadB always")
-    field(FRVL, "4")
-    field(FRST, "AquadB prescaler")
+    field(THST, "AquadB prescaler")
     field(SCAN, "I/O Intr")
 }
 
-record(ao,"$(P)$(R)PositionCompareMinPosition") {
-    field(PINI, "YES")
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MIN_POSITION")
-}
-
-record(ai,"$(P)$(R)PositionCompareMinPosition_RBV") {
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MIN_POSITION")
-    field(SCAN, "I/O Intr")
-}
-
-record(ao,"$(P)$(R)PositionCompareMaxPosition") {
-    field(PINI, "YES")
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MAX_POSITION")
-}
-
-record(ai,"$(P)$(R)PositionCompareMaxPosition_RBV") {
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_MAX_POSITION")
-    field(SCAN, "I/O Intr")
-}
-
-record(ao,"$(P)$(R)PositionCompareStepSize") {
-    field(PINI, "YES")
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_STEP_SIZE")
-}
-
-record(ai,"$(P)$(R)PositionCompareStepSize_RBV") {
-    field(PREC,"$(PREC)")
-    field(DTYP, "asynFloat64")
-    field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_STEP_SIZE")
-    field(SCAN, "I/O Intr")
-}
-
-record(mbbo,"$(P)$(R)PositionCompareInterFactor") {
+record(mbbo,"$(P)$(M)PositionCompareInterFactor") {
     field(PINI, "YES")
     field(DTYP, "asynInt32")
     field(ZRVL, "0")
@@ -91,7 +47,7 @@ record(mbbo,"$(P)$(R)PositionCompareInterFactor") {
     field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_INTER_FACTOR")
 }
 
-record(mbbi,"$(P)$(R)PositionCompareInterFactor_RBV") {
+record(mbbi,"$(P)$(M)PositionCompareInterFactor_RBV") {
     field(PINI, "YES")
     field(DTYP, "asynInt32")
     field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_INTER_FACTOR")
@@ -108,7 +64,7 @@ record(mbbi,"$(P)$(R)PositionCompareInterFactor_RBV") {
     field(SCAN, "I/O Intr")
 }
 
-record(mbbo,"$(P)$(R)PositionComparePulseWidth") {
+record(mbbo,"$(P)$(M)PositionComparePulseWidth") {
     field(PINI, "YES")
     field(DTYP, "asynInt32")
     field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_PULSE_WIDTH")
@@ -122,7 +78,7 @@ record(mbbo,"$(P)$(R)PositionComparePulseWidth") {
     field(THST, "10.0")
 }
 
-record(mbbi,"$(P)$(R)PositionComparePulseWidth_RBV") {
+record(mbbi,"$(P)$(M)PositionComparePulseWidth_RBV") {
     field(PINI, "YES")
     field(DTYP, "asynInt32")
     field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_PULSE_WIDTH")
@@ -137,7 +93,7 @@ record(mbbi,"$(P)$(R)PositionComparePulseWidth_RBV") {
     field(SCAN, "I/O Intr")
 }
 
-record(mbbo,"$(P)$(R)PositionCompareSettlingTime") {
+record(mbbo,"$(P)$(M)PositionCompareSettlingTime") {
     field(PINI, "YES")
     field(DTYP, "asynInt32")
     field(OUT,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_SETTLING_TIME")
@@ -151,7 +107,7 @@ record(mbbo,"$(P)$(R)PositionCompareSettlingTime") {
     field(THST, "12.0")
 }
 
-record(mbbi,"$(P)$(R)PositionCompareSettlingTime_RBV") {
+record(mbbi,"$(P)$(M)PositionCompareSettlingTime_RBV") {
     field(PINI, "YES")
     field(DTYP, "asynInt32")
     field(INP,"@asyn($(PORT),$(ADDR))XPS_POSITION_COMPARE_SETTLING_TIME")

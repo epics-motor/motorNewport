@@ -30,7 +30,6 @@ static const double positionComparePulseWidths[MAX_PULSE_WIDTHS]     = {0.2,   1
 static const double positionCompareSettlingTimes[MAX_SETTLING_TIMES] = {0.075, 1.0, 4.0, 12.0};
 static const double positionCompareInterFactor[MAX_INTER_FACTOR] = {4, 16, 256, 4096, 65536};
 typedef enum {
-  XPSPositionCompareModeDisable,
   XPSPositionCompareModePulse,
   XPSPositionCompareModeAquadBWindowed,
   XPSPositionCompareModeAquadBAlways,
@@ -41,9 +40,6 @@ typedef enum {
 #define XPSMinJerkString                      "XPS_MIN_JERK"
 #define XPSMaxJerkString                      "XPS_MAX_JERK"
 #define XPSPositionCompareModeString          "XPS_POSITION_COMPARE_MODE"
-#define XPSPositionCompareMinPositionString   "XPS_POSITION_COMPARE_MIN_POSITION"
-#define XPSPositionCompareMaxPositionString   "XPS_POSITION_COMPARE_MAX_POSITION"
-#define XPSPositionCompareStepSizeString      "XPS_POSITION_COMPARE_STEP_SIZE"
 #define XPSPositionCompareInterFactorString   "XPS_POSITION_COMPARE_INTER_FACTOR"
 #define XPSPositionComparePulseWidthString    "XPS_POSITION_COMPARE_PULSE_WIDTH"
 #define XPSPositionCompareSettlingTimeString  "XPS_POSITION_COMPARE_SETTLING_TIME"
@@ -106,9 +102,6 @@ class epicsShareClass XPSController : public asynMotorController {
   int XPSMinJerk_;
   int XPSMaxJerk_;
   int XPSPositionCompareMode_;
-  int XPSPositionCompareMinPosition_;
-  int XPSPositionCompareMaxPosition_;
-  int XPSPositionCompareStepSize_;
   int XPSPositionCompareInterFactor_;
   int XPSPositionComparePulseWidth_;
   int XPSPositionCompareSettlingTime_;
