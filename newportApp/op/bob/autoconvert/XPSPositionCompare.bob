@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2025-05-02 15:16:15 by epics-->
 <display version="2.0.0">
   <name>XPSPositionCompare</name>
   <x>428</x>
   <y>115</y>
-  <width>880</width>
+  <width>1030</width>
   <height>140</height>
   <background_color>
     <color red="187" green="187" blue="187">
@@ -47,7 +46,7 @@
   <widget type="label" version="2.0.0">
     <name>text #12</name>
     <text>XPS Position Compare</text>
-    <x>310</x>
+    <x>401</x>
     <y>5</y>
     <width>229</width>
     <height>26</height>
@@ -61,12 +60,12 @@
     <name>polyline #15</name>
     <x>2</x>
     <y>34</y>
-    <width>880</width>
+    <width>1030</width>
     <height>0</height>
     <points>
       <point x="0.0" y="0.0">
       </point>
-      <point x="880.0" y="0.0">
+      <point x="1030.0" y="0.0">
       </point>
     </points>
     <line_width>1</line_width>
@@ -91,270 +90,8 @@
     </foreground_color>
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
-  <widget type="rectangle" version="2.0.0">
-    <name>rectangle #22</name>
-    <x>5</x>
-    <y>80</y>
-    <width>870</width>
-    <height>55</height>
-    <line_width>1</line_width>
-    <line_color>
-      <color red="0" green="0" blue="0">
-      </color>
-    </line_color>
-    <background_color>
-      <color red="0" green="0" blue="0">
-      </color>
-    </background_color>
-    <transparent>true</transparent>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #25</name>
-    <pv_name>$(P)$(M1).DESC</pv_name>
-    <x>10</x>
-    <y>110</y>
-    <width>200</width>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <background_color>
-      <color red="199" green="187" blue="109">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="combo" version="2.0.0">
-    <name>menu #29</name>
-    <pv_name>$(P)$(M1)PositionCompareMode</pv_name>
-    <x>215</x>
-    <y>110</y>
-    <width>130</width>
-    <height>20</height>
-    <background_color>
-      <color red="115" green="223" blue="255">
-      </color>
-    </background_color>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #32</name>
-    <pv_name>$(P)$(M1)PositionCompareMode_RBV</pv_name>
-    <x>215</x>
-    <y>88</y>
-    <width>130</width>
-    <height>18</height>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <background_color>
-      <color red="187" green="187" blue="187">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <horizontal_alignment>1</horizontal_alignment>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textentry" version="3.0.0">
-    <name>text entry #36</name>
-    <pv_name>$(P)$(M1)PositionCompareStepSize</pv_name>
-    <x>560</x>
-    <y>110</y>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <background_color>
-      <color red="115" green="223" blue="255">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="combo" version="2.0.0">
-    <name>menu #40</name>
-    <pv_name>$(P)$(M1)PositionComparePulseWidth</pv_name>
-    <x>665</x>
-    <y>110</y>
-    <height>20</height>
-    <background_color>
-      <color red="115" green="223" blue="255">
-      </color>
-    </background_color>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="combo" version="2.0.0">
-    <name>menu #43</name>
-    <pv_name>$(P)$(M1)PositionCompareSettlingTime</pv_name>
-    <x>770</x>
-    <y>110</y>
-    <height>20</height>
-    <background_color>
-      <color red="115" green="223" blue="255">
-      </color>
-    </background_color>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #46</name>
-    <pv_name>$(P)$(M1)PositionCompareStepSize_RBV</pv_name>
-    <x>560</x>
-    <y>88</y>
-    <height>18</height>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <background_color>
-      <color red="187" green="187" blue="187">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <horizontal_alignment>1</horizontal_alignment>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #50</name>
-    <pv_name>$(P)$(M1)PositionComparePulseWidth_RBV</pv_name>
-    <x>665</x>
-    <y>88</y>
-    <height>18</height>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <background_color>
-      <color red="187" green="187" blue="187">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <horizontal_alignment>1</horizontal_alignment>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #54</name>
-    <pv_name>$(P)$(M1)PositionCompareSettlingTime_RBV</pv_name>
-    <x>770</x>
-    <y>88</y>
-    <height>18</height>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <background_color>
-      <color red="187" green="187" blue="187">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <horizontal_alignment>1</horizontal_alignment>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textentry" version="3.0.0">
-    <name>text entry #58</name>
-    <pv_name>$(P)$(M1)PositionCompareMinPosition</pv_name>
-    <x>350</x>
-    <y>110</y>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <background_color>
-      <color red="115" green="223" blue="255">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #62</name>
-    <pv_name>$(P)$(M1)PositionCompareMinPosition_RBV</pv_name>
-    <x>350</x>
-    <y>88</y>
-    <height>18</height>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <background_color>
-      <color red="187" green="187" blue="187">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <horizontal_alignment>1</horizontal_alignment>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textentry" version="3.0.0">
-    <name>text entry #66</name>
-    <pv_name>$(P)$(M1)PositionCompareMaxPosition</pv_name>
-    <x>455</x>
-    <y>110</y>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <background_color>
-      <color red="115" green="223" blue="255">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>text update #70</name>
-    <pv_name>$(P)$(M1)PositionCompareMaxPosition_RBV</pv_name>
-    <x>455</x>
-    <y>88</y>
-    <height>18</height>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <background_color>
-      <color red="187" green="187" blue="187">
-      </color>
-    </background_color>
-    <format>1</format>
-    <show_units>false</show_units>
-    <horizontal_alignment>1</horizontal_alignment>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
   <widget type="label" version="2.0.0">
-    <name>text #74</name>
+    <name>text #22</name>
     <text>Position</text>
     <x>360</x>
     <y>56</y>
@@ -370,7 +107,7 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #77</name>
+    <name>text #25</name>
     <text>Position</text>
     <x>465</x>
     <y>56</y>
@@ -386,11 +123,11 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #80</name>
-    <text>Size</text>
-    <x>590</x>
+    <name>text #28</name>
+    <text>Increment</text>
+    <x>565</x>
     <y>56</y>
-    <width>40</width>
+    <width>90</width>
     <font>
       <font family="Liberation Sans" style="REGULAR" size="16.0">
       </font>
@@ -402,11 +139,11 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #83</name>
-    <text>Minimum</text>
-    <x>365</x>
+    <name>text #31</name>
+    <text>Start</text>
+    <x>375</x>
     <y>40</y>
-    <width>70</width>
+    <width>50</width>
     <font>
       <font family="Liberation Sans" style="REGULAR" size="16.0">
       </font>
@@ -418,11 +155,11 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #86</name>
-    <text>Maximum</text>
-    <x>470</x>
+    <name>text #34</name>
+    <text>End</text>
+    <x>490</x>
     <y>40</y>
-    <width>70</width>
+    <width>30</width>
     <font>
       <font family="Liberation Sans" style="REGULAR" size="16.0">
       </font>
@@ -434,23 +171,7 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #89</name>
-    <text>Step</text>
-    <x>590</x>
-    <y>40</y>
-    <width>40</width>
-    <font>
-      <font family="Liberation Sans" style="REGULAR" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color red="10" green="0" blue="184">
-      </color>
-    </foreground_color>
-    <horizontal_alignment>1</horizontal_alignment>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>text #92</name>
+    <name>text #37</name>
     <text>Width (us)</text>
     <x>665</x>
     <y>56</y>
@@ -465,7 +186,7 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #95</name>
+    <name>text #40</name>
     <text>Pulse</text>
     <x>690</x>
     <y>40</y>
@@ -481,7 +202,7 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #98</name>
+    <name>text #43</name>
     <text>Time (us)</text>
     <x>775</x>
     <y>56</y>
@@ -497,7 +218,7 @@
     <horizontal_alignment>1</horizontal_alignment>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>text #101</name>
+    <name>text #46</name>
     <text>Settling</text>
     <x>780</x>
     <y>40</y>
@@ -511,5 +232,32 @@
       </color>
     </foreground_color>
     <horizontal_alignment>1</horizontal_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>text #49</name>
+    <text>Enable</text>
+    <x>921</x>
+    <y>56</y>
+    <width>60</width>
+    <font>
+      <font family="Liberation Sans" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="10" green="0" blue="184">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>composite #52</name>
+    <macros>
+      <M>$(M1)</M>
+    </macros>
+    <file>XPSPositionCompareN.bob</file>
+    <x>5</x>
+    <y>80</y>
+    <width>1020</width>
+    <height>55</height>
   </widget>
 </display>

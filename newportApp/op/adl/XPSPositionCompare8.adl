@@ -307,7 +307,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M1)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M1)"
 }
 composite {
 	object {
@@ -317,7 +317,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M2)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M2)"
 }
 composite {
 	object {
@@ -327,7 +327,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M3)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M3)"
 }
 composite {
 	object {
@@ -337,7 +337,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M4)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M4)"
 }
 composite {
 	object {
@@ -347,7 +347,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M5)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M5)"
 }
 composite {
 	object {
@@ -357,7 +357,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M6)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M6)"
 }
 composite {
 	object {
@@ -367,7 +367,7 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M7)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M7)"
 }
 composite {
 	object {
@@ -377,5 +377,5 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M8)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M8)"
 }
