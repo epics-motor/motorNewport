@@ -266,7 +266,7 @@ composite {
 				height=20
 			}
 			monitor {
-				chan="$(P)$(M)PC)StartPosition_RBV"
+				chan="$(P)$(M)PCOStartPosition_RBV"
 				clr=54
 				bclr=4
 			}

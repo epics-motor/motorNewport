@@ -307,5 +307,5 @@ composite {
 		height=55
 	}
 	"composite name"=""
-	"composite file"="XPSPositionCompareN.adl; M=$(M1)"
+	"composite file"="XPSPositionCompareN.adl; P=$(P), M=$(M)"
 }
