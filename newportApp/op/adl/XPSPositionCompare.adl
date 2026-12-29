@@ -1,13 +1,13 @@
 
 file {
-	name="/home/epics/support/motor/modules/motorNewport/newportApp/op/adl/XPSPositionCompare.adl"
+	name="/home/epics/devel/motor-7-2-2/modules/motorNewport/newportApp/op/adl/XPSPositionCompare.adl"
 	version=030117
 }
 display {
 	object {
 		x=428
 		y=115
-		width=880
+		width=1030
 		height=140
 	}
 	clr=14
@@ -117,7 +117,7 @@ text {
 }
 text {
 	object {
-		x=310
+		x=401
 		y=5
 		width=229
 		height=26
@@ -133,7 +133,7 @@ polyline {
 	object {
 		x=2
 		y=34
-		width=880
+		width=1030
 		height=0
 	}
 	"basic attribute" {
@@ -142,7 +142,7 @@ polyline {
 	}
 	points {
 		(2,34)
-		(882,34)
+		(1032,34)
 	}
 }
 text {
@@ -158,216 +158,6 @@ text {
 	}
 	textix="Mode"
 	align="horiz. centered"
-}
-rectangle {
-	object {
-		x=5
-		y=80
-		width=870
-		height=55
-	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=110
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M1).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=110
-		width=130
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=88
-		width=130
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
 }
 text {
 	object {
@@ -399,58 +189,44 @@ text {
 }
 text {
 	object {
-		x=590
+		x=565
 		y=56
-		width=40
+		width=90
 		height=20
 	}
 	"basic attribute" {
 		clr=54
 		fill="outline"
 	}
-	textix="Size"
+	textix="Increment"
 	align="horiz. centered"
 }
 text {
 	object {
-		x=365
+		x=375
 		y=40
-		width=70
+		width=50
 		height=20
 	}
 	"basic attribute" {
 		clr=54
 		fill="outline"
 	}
-	textix="Minimum"
+	textix="Start"
 	align="horiz. centered"
 }
 text {
 	object {
-		x=470
+		x=490
 		y=40
-		width=70
+		width=30
 		height=20
 	}
 	"basic attribute" {
 		clr=54
 		fill="outline"
 	}
-	textix="Maximum"
-	align="horiz. centered"
-}
-text {
-	object {
-		x=590
-		y=40
-		width=40
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-		fill="outline"
-	}
-	textix="Step"
+	textix="End"
 	align="horiz. centered"
 }
 text {
@@ -508,4 +284,28 @@ text {
 	}
 	textix="Settling"
 	align="horiz. centered"
+}
+text {
+	object {
+		x=921
+		y=56
+		width=60
+		height=20
+	}
+	"basic attribute" {
+		clr=54
+		fill="outline"
+	}
+	textix="Enable"
+	align="horiz. centered"
+}
+composite {
+	object {
+		x=5
+		y=80
+		width=1020
+		height=55
+	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M1)"
 }

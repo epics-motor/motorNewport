@@ -1,13 +1,13 @@
 
 file {
-	name="/home/epics/devel/motor/motorApp/op/adl/XPSPositionCompare8.adl"
-	version=030107
+	name="/home/epics/devel/motor/modules/motorNewport/newportApp/op/adl/XPSPositionCompare8.adl"
+	version=030117
 }
 display {
 	object {
-		x=428
-		y=115
-		width=880
+		x=277
+		y=279
+		width=1030
 		height=560
 	}
 	clr=14
@@ -89,9 +89,9 @@ display {
 }
 text {
 	object {
-		x=33
+		x=28
 		y=56
-		width=100
+		width=110
 		height=20
 	}
 	"basic attribute" {
@@ -103,9 +103,9 @@ text {
 }
 text {
 	object {
-		x=38
+		x=63
 		y=40
-		width=100
+		width=50
 		height=20
 	}
 	"basic attribute" {
@@ -117,23 +117,23 @@ text {
 }
 text {
 	object {
-		x=282
+		x=392
 		y=5
-		width=286
+		width=247
 		height=26
 	}
 	"basic attribute" {
 		clr=14
 		fill="outline"
 	}
-	textix="XPS Position Compare"
+	textix="XPS Position Compare 8"
 	align="horiz. centered"
 }
 polyline {
 	object {
 		x=2
 		y=34
-		width=880
+		width=1030
 		height=0
 	}
 	"basic attribute" {
@@ -142,161 +142,14 @@ polyline {
 	}
 	points {
 		(2,34)
-		(882,34)
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=110
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M1).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-rectangle {
-	object {
-		x=4
-		y=140
-		width=840
-		height=55
-	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
-}
-"text update" {
-	object {
-		x=9
-		y=170
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M1).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=170
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M2).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=230
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M3).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=290
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M4).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=350
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M5).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=410
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M6).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=470
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M7).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=10
-		y=530
-		width=200
-		height=20
-	}
-	monitor {
-		chan="$(P)$(M8).DESC"
-		clr=14
-		bclr=45
-	}
-	limits {
+		(1032,34)
 	}
 }
 text {
 	object {
-		x=215
+		x=245
 		y=56
-		width=129
+		width=40
 		height=20
 	}
 	"basic attribute" {
@@ -306,272 +159,11 @@ text {
 	textix="Mode"
 	align="horiz. centered"
 }
-menu {
-	object {
-		x=215
-		y=110
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=88
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=214
-		y=170
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=214
-		y=148
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=170
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M2)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=148
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M2)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=230
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M3)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=208
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M3)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=290
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M4)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=268
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M4)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=350
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M5)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=328
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M5)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=410
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M6)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=388
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M6)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=470
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M7)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=448
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M7)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-menu {
-	object {
-		x=215
-		y=530
-		width=129
-		height=20
-	}
-	control {
-		chan="$(P)$(M8)PositionCompareMode"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=215
-		y=508
-		width=129
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M8)PositionCompareMode_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
 text {
 	object {
-		x=350
+		x=360
 		y=56
-		width=100
+		width=80
 		height=20
 	}
 	"basic attribute" {
@@ -583,9 +175,9 @@ text {
 }
 text {
 	object {
-		x=455
+		x=465
 		y=56
-		width=100
+		width=80
 		height=20
 	}
 	"basic attribute" {
@@ -597,58 +189,44 @@ text {
 }
 text {
 	object {
-		x=560
+		x=565
 		y=56
-		width=100
+		width=90
 		height=20
 	}
 	"basic attribute" {
 		clr=54
 		fill="outline"
 	}
-	textix="Size"
+	textix="Increment"
 	align="horiz. centered"
 }
 text {
 	object {
-		x=350
+		x=375
 		y=40
-		width=100
+		width=50
 		height=20
 	}
 	"basic attribute" {
 		clr=54
 		fill="outline"
 	}
-	textix="Minimum"
+	textix="Start"
 	align="horiz. centered"
 }
 text {
 	object {
-		x=455
+		x=490
 		y=40
-		width=100
+		width=30
 		height=20
 	}
 	"basic attribute" {
 		clr=54
 		fill="outline"
 	}
-	textix="Maximum"
-	align="horiz. centered"
-}
-text {
-	object {
-		x=560
-		y=40
-		width=100
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-		fill="outline"
-	}
-	textix="Step"
+	textix="End"
 	align="horiz. centered"
 }
 text {
@@ -667,9 +245,9 @@ text {
 }
 text {
 	object {
-		x=665
+		x=690
 		y=40
-		width=100
+		width=50
 		height=20
 	}
 	"basic attribute" {
@@ -681,9 +259,9 @@ text {
 }
 text {
 	object {
-		x=770
+		x=775
 		y=56
-		width=100
+		width=90
 		height=20
 	}
 	"basic attribute" {
@@ -695,9 +273,9 @@ text {
 }
 text {
 	object {
-		x=770
+		x=780
 		y=40
-		width=100
+		width=80
 		height=20
 	}
 	"basic attribute" {
@@ -707,1485 +285,97 @@ text {
 	textix="Settling"
 	align="horiz. centered"
 }
-"text entry" {
+text {
 	object {
-		x=350
-		y=110
-		width=100
+		x=921
+		y=56
+		width=60
 		height=20
 	}
-	control {
-		chan="$(P)$(M1)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=110
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMinPosition_RBV"
+	"basic attribute" {
 		clr=54
-		bclr=4
+		fill="outline"
 	}
+	textix="Enable"
 	align="horiz. centered"
-	limits {
-	}
 }
-"text update" {
-	object {
-		x=455
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=88
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=349
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=454
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=559
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=664
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=769
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M1)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=349
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=454
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=559
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=664
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=769
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M1)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M2)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M2)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M2)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M2)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=170
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M2)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M2)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M2)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M2)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M2)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=148
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M2)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=230
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M3)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=230
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M3)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=230
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M3)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=230
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M3)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=230
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M3)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=208
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M3)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=208
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M3)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=208
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M3)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=208
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M3)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=208
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M3)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=290
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M4)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=290
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M4)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=290
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M4)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=290
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M4)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=290
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M4)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=268
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M4)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=268
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M4)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=268
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M4)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=268
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M4)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=268
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M4)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=350
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M5)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=350
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M5)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=350
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M5)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=350
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M5)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=350
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M5)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=328
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M5)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=328
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M5)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=328
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M5)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=328
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M5)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=328
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M5)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=410
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M6)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=410
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M6)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=410
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M6)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=410
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M6)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=410
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M6)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=388
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M6)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=388
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M6)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=388
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M6)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=388
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M6)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=388
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M6)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=470
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M7)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=470
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M7)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=470
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M7)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=470
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M7)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=470
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M7)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=448
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M7)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=448
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M7)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=448
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M7)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=448
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M7)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=448
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M7)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=350
-		y=530
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M8)PositionCompareMinPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=455
-		y=530
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M8)PositionCompareMaxPosition"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=560
-		y=530
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M8)PositionCompareStepSize"
-		clr=14
-		bclr=51
-	}
-	clrmod="discrete"
-	limits {
-	}
-}
-menu {
-	object {
-		x=665
-		y=530
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M8)PositionComparePulseWidth"
-		clr=14
-		bclr=51
-	}
-}
-menu {
-	object {
-		x=770
-		y=530
-		width=100
-		height=20
-	}
-	control {
-		chan="$(P)$(M8)PositionCompareSettlingTime"
-		clr=14
-		bclr=51
-	}
-}
-"text update" {
-	object {
-		x=350
-		y=508
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M8)PositionCompareMinPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=455
-		y=508
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M8)PositionCompareMaxPosition_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=560
-		y=508
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M8)PositionCompareStepSize_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=665
-		y=508
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M8)PositionComparePulseWidth_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=770
-		y=508
-		width=100
-		height=18
-	}
-	monitor {
-		chan="$(P)$(M8)PositionCompareSettlingTime_RBV"
-		clr=54
-		bclr=4
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-rectangle {
+composite {
 	object {
 		x=5
 		y=80
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M1)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=140
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M2)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=200
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M3)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=260
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M4)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=320
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M5)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=380
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M6)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=440
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M7)"
 }
-rectangle {
+composite {
 	object {
 		x=5
 		y=500
-		width=870
+		width=1020
 		height=55
 	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-	}
+	"composite name"=""
+	"composite file"="XPSPositionCompareN.adl; M=$(M8)"
 }
